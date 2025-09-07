@@ -1,0 +1,5 @@
+com\arcade\machine\repository\MachineRepository.class
+com\arcade\machine\controller\MachineController.class
+com\arcade\machine\MachineServiceApplication.class
+com\arcade\machine\model\MachineModel.class
+com\arcade\machine\service\MachineService.class
