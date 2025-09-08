@@ -1,5 +1,6 @@
-C:\Users\ranas\Documents\arcade_system\arcade_system2\arcade_customer\src\main\java\com\arcade\customer\controller\CustomerController.java
-C:\Users\ranas\Documents\arcade_system\arcade_system2\arcade_customer\src\main\java\com\arcade\customer\CustomerServiceApplication.java
-C:\Users\ranas\Documents\arcade_system\arcade_system2\arcade_customer\src\main\java\com\arcade\customer\model\CustomerModel.java
-C:\Users\ranas\Documents\arcade_system\arcade_system2\arcade_customer\src\main\java\com\arcade\customer\repository\CustomerRepository.java
-C:\Users\ranas\Documents\arcade_system\arcade_system2\arcade_customer\src\main\java\com\arcade\customer\service\CustomerService.java
+/Users/sourishaggarwal/arcade-system/arcade_customer/src/main/java/com/arcade/customer/CustomerServiceApplication.java
+/Users/sourishaggarwal/arcade-system/arcade_customer/src/main/java/com/arcade/customer/controller/CustomerController.java
+/Users/sourishaggarwal/arcade-system/arcade_customer/src/main/java/com/arcade/customer/dto/MachineDto.java
+/Users/sourishaggarwal/arcade-system/arcade_customer/src/main/java/com/arcade/customer/model/CustomerModel.java
+/Users/sourishaggarwal/arcade-system/arcade_customer/src/main/java/com/arcade/customer/repository/CustomerRepository.java
+/Users/sourishaggarwal/arcade-system/arcade_customer/src/main/java/com/arcade/customer/service/CustomerService.java

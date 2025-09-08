@@ -17,8 +17,21 @@ public class MachineService {
         return machineRepository.findAll();
     }
 
+    public MachineModel getMachineById(int id) {
+        return machineRepository.findById(id);
+    }
+
     public String addMachine(MachineModel machine) {
         int rows = machineRepository.save(machine);
         return rows > 0 ? "Machine added successfully!" : "Failed to add machine.";
+    }
+
+    public MachineModel updateMachine(int id, MachineModel machine) {
+        int rows = machineRepository.update(id, machine);
+        return rows > 0 ? machineRepository.findById(id) : null;
+    }
+
+    public void deleteMachineById(int id) {
+        machineRepository.deleteById(id);
     }
 }

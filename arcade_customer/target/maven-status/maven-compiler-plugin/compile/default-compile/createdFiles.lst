@@ -1,5 +1,1 @@
-com\arcade\customer\repository\CustomerRepository.class
-com\arcade\customer\controller\CustomerController.class
-com\arcade\customer\service\CustomerServiceApplication.class
-com\arcade\customer\model\CustomerModel.class
-com\arcade\customer\service\CustomerService.class
+com/arcade/customer/dto/MachineDto.class
